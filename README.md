@@ -14,7 +14,7 @@ Play it online on Itch.io at https://unusualfrog.itch.io/pokepuzzle
 
 ## Screenshots
 
-![App Screenshot](https://i.imgur.com/KGilYhu.gif)
+![App Screenshot](https://github.com/UnusualFrog/PokePuzzle/blob/main/pokepuzzle_low_low.GIF)
 
 ![App Screenshot](https://i.imgur.com/tNgLLbm.png)
 
